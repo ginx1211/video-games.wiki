@@ -1,0 +1,17 @@
+So you're a gamer? I see.. Where are you on the leader boards? What's your Rank?
+
+It might surprise you if you're not in the community but nowadays it's fairly regular for someone to ask you that if they know you play some video game, any [video game](https://ginx.tv) almost, even that  phone app style you've downloaded a few hours ago has some type of system to rank people or at least a leader board. And that's just pure geniality. 
+
+Here's why: the human being has the mind wired to gauge everything around him and measure it and split it into several categories, that's why we're able to determine when we're afraid of something, it something it's too high or too low, too fast or too heavy. We're constantly measuring not just ourselves but the world that we're surrounded with, and that's why Rankings are a way we like engage with, we just love measures.
+
+That explains just a part of it, not all obviously, and doing this is just as simple as any other human instinct. We fall into the traps of believing that stats, leader-boards and being ranked is how we can know if we're good at something or at least better than this or that (remember, that's why we have a fortune 500). Doing so isn't always a bad thing, here's why:
+
+Getting Better: our lives evolve around something we call feedback, we know we're good at something but we need validation from at least our peers, we have to know where's the line so we can cross it right? Getting better at playing league of legends is displayed with a better spot when ranked. If we look at some of the stats of the players that are better ranked than us, we know what we need to do to get there. They're obviously doing better if they're better ranked right?
+
+Measuring our Performance: different games require different skill-sets and to enhance our performance and understand how measuring it will improve us at being better and better we need to look at the game with a fresh set of eyes and beliefs every now and then. It's not just by playing countless hours that we'll get better. We have to understand how our choices within the game (from characters, to lanes and equip) affect our overall performance, only then we'll be able to perform and deliver better results.
+
+Gloating about Being Better: yes, we do understand most of us enjoy the play much more than the gloat, but there's always that 14 year old that sometimes comes from within that will make you feel you're better than everybody else because you're better ranked. Don't be that guy, but this is definitely why some people play and are reminding you all the time about the rank.
+
+Trying to Reach Pro-Level: With so many brands supporting gamers by sponsorship and money prizes of thousands of dollars, becoming a pro-level player is to some players a life-goal. If you were to tell that to someone twenty years ago they’d call you crazy to pursue gaming as a career, but nowadays the paradigm has changed and evolved, and specially for the millennial generation and the even younger ones (X generation right?), their daily life in front of a PC or a gaming console while making money is a dream come true. Without ranks brands wouldn't be able to determine who they want to sponsor and why are they good players. A Ranking system definitely made things easy and got even more people hooked on the game to reach that #1 spot.
+
+So here you have it: the top reasons why people love ranks and why it matters so much to the gaming community, and specially to league of legends.
